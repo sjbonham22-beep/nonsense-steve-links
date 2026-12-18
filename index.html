@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Nonsense Steve links — Twitch streams Mon, Fri & Sat at 7 PM CT, Punching Air clips on YouTube, TikTok, Instagram and Facebook, plus The Who Farted Crew at WhoFartedCrew.com." />
+<link rel="icon" href="data:," />
+<title>Nonsense Steve Links</title>
+<meta property="og:title" content="Nonsense Steve Links" />
+<meta property="og:description" content="Nonsense Steve links — Twitch streams Mon, Fri &amp; Sat at 7 PM CT, Punching Air clips on YouTube, TikTok, Instagram and Facebook, plus The Who Farted Crew at WhoFartedCrew.com." />
+<meta name="twitter:title" content="Nonsense Steve Links" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0a1f44;
+    --navy-2:#102c5e;
+    --blue:#1557c0;
+    --gold:#f5b921;
+    --gold-2:#ffd34d;
+    --bg:#eef3fc;
+    --surface:#ffffff;
+    --ink:#0a1f44;
+    --muted:#4c5f85;
+    --line:#d3def2;
+    --tile:#e8effc;
+    --shadow:0 10px 28px rgba(10,31,68,.12);
+    --dot:rgba(21,87,192,.14);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#06122c;
+      --surface:#0c2149;
+      --ink:#f2f6ff;
+      --muted:#a9bce0;
+      --line:#1e3a70;
+      --tile:#122c5e;
+      --shadow:0 12px 30px rgba(0,0,0,.4);
+      --dot:rgba(245,185,33,.13);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:
+      radial-gradient(circle at 1px 1px, var(--dot) 1.6px, transparent 0) 0 0/22px 22px,
+      var(--bg);
+    color:var(--ink);
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:560px;margin:0 auto;padding:28px 18px 44px}
+
+  /* ---------- Identity ---------- */
+  .identity{text-align:center;padding:14px 4px 6px}
+  .handle{
+    display:inline-block;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    font-size:.78rem;color:var(--blue);
+    border:2px solid var(--gold);border-radius:999px;padding:6px 14px;background:var(--surface);
+  }
+  @media (prefers-color-scheme: dark){ .handle{color:var(--gold-2)} }
+  h1{
+    font-family:"Anton",Impact,sans-serif;font-weight:400;
+    font-size:clamp(3.1rem,13.5vw,5rem);line-height:.94;letter-spacing:.01em;
+    text-transform:uppercase;margin:18px 0 0;color:var(--navy);
+  }
+  @media (prefers-color-scheme: dark){ h1{color:#fff} }
+  h1 .outline{
+    color:transparent;
+    -webkit-text-stroke:2.5px var(--gold);
+    text-stroke:2.5px var(--gold);
+  }
+  @supports not (-webkit-text-stroke:1px black){ h1 .outline{color:var(--gold)} }
+  .tagline{margin:16px auto 0;max-width:42ch;font-size:1.05rem;line-height:1.5;color:var(--muted)}
+  .tagline strong{color:var(--ink)}
+
+  .next{
+    margin:22px auto 0;max-width:460px;
+    display:flex;align-items:center;gap:12px;text-align:left;
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:13px 16px;box-shadow:var(--shadow);
+  }
+  .pulse{flex:none;width:12px;height:12px;border-radius:50%;background:var(--gold);
+    box-shadow:0 0 0 0 rgba(245,185,33,.55);animation:pulse 2.2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(245,185,33,0)}100%{box-shadow:0 0 0 0 rgba(245,185,33,0)}}
+  @media (prefers-reduced-motion: reduce){ .pulse{animation:none} }
+  .next b{display:block;font-size:.98rem}
+  .next span{display:block;font-size:.88rem;color:var(--muted);margin-top:1px}
+
+  /* ---------- Sections ---------- */
+  h2{
+    font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;
+    letter-spacing:.04em;font-size:1.35rem;margin:34px 2px 14px;
+    display:flex;align-items:center;gap:12px;
+  }
+  h2::after{content:"";flex:1;height:3px;border-radius:2px;
+    background:repeating-linear-gradient(115deg,var(--gold) 0 14px,transparent 14px 22px)}
+
+  /* ---------- Link cards ---------- */
+  .links{display:grid;gap:12px}
+  .card{
+    display:flex;align-items:center;gap:15px;
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    padding:16px 18px;min-height:76px;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease;
+  }
+  .card:hover,.card:focus-visible{transform:translateY(-2px);border-color:var(--gold);outline:none}
+  .card:focus-visible{box-shadow:0 0 0 3px var(--gold)}
+  .icon{
+    flex:none;width:48px;height:48px;border-radius:14px;
+    display:grid;place-items:center;background:var(--tile);color:var(--blue);
+  }
+  @media (prefers-color-scheme: dark){ .icon{color:var(--gold-2)} }
+  .icon svg{width:26px;height:26px;fill:currentColor}
+  .icon svg.stroke{fill:none;stroke:currentColor;stroke-width:2}
+  .card .txt{flex:1;min-width:0}
+  .card .name{display:block;font-weight:800;font-size:1.08rem;line-height:1.2}
+  .card .sub{display:block;color:var(--muted);font-size:.92rem;line-height:1.35;margin-top:2px}
+  .arrow{flex:none;font-size:1.25rem;font-weight:800;color:var(--gold)}
+
+  .card.hero{
+    background:linear-gradient(135deg,var(--navy-2),var(--navy) 60%);
+    border-color:var(--navy);color:#fff;padding:22px 20px;min-height:104px;
+    position:relative;overflow:hidden;
+  }
+  .card.hero::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 1px 1px, rgba(255,211,77,.18) 1.6px, transparent 0) 0 0/20px 20px;
+    pointer-events:none;
+  }
+  .card.hero .icon{background:var(--gold);color:var(--navy);width:56px;height:56px;border-radius:16px;position:relative}
+  .card.hero .icon svg{width:32px;height:32px}
+  .card.hero .txt{position:relative}
+  .card.hero .name{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;
+    letter-spacing:.03em;font-size:1.55rem}
+  .card.hero .sub{color:#c9d8f5;font-size:.98rem}
+  .card.hero .sub b{color:var(--gold-2)}
+  .card.hero .arrow{position:relative;font-size:1.5rem}
+
+  .card.crew{
+    background:linear-gradient(135deg,var(--gold-2),var(--gold));
+    border-color:var(--gold);color:var(--navy);padding:20px;min-height:96px;
+  }
+  .card.crew .icon{background:var(--navy);color:var(--gold-2);width:54px;height:54px;border-radius:16px}
+  .card.crew .icon svg{width:30px;height:30px}
+  .card.crew .name{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;
+    letter-spacing:.03em;font-size:1.4rem}
+  .card.crew .sub{color:#3d2f05;font-size:.96rem}
+  .card.crew .sub b{color:var(--navy)}
+  .card.crew .arrow{color:var(--navy);font-size:1.4rem}
+
+  /* ---------- Schedule ---------- */
+  .week{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .day{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:14px 8px;text-align:center;box-shadow:var(--shadow);
+  }
+  .day .d{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:1.05rem}
+  .day .t{color:var(--muted);font-size:.85rem;font-weight:600;margin-top:3px}
+  .day.today{border-color:var(--gold);border-width:2px}
+  .day.today .t{color:var(--blue);font-weight:800}
+  @media (prefers-color-scheme: dark){ .day.today .t{color:var(--gold-2)} }
+  .thu{
+    margin-top:10px;display:flex;align-items:center;gap:13px;
+    border:2px dashed var(--gold);border-radius:16px;padding:14px 16px;min-height:64px;
+    background:var(--surface);transition:transform .15s ease;
+  }
+  .thu:hover,.thu:focus-visible{transform:translateY(-2px);outline:none}
+  .thu:focus-visible{box-shadow:0 0 0 3px var(--gold)}
+  .thu .badge{
+    flex:none;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.04em;
+    background:var(--gold);color:var(--navy);border-radius:10px;padding:7px 10px;font-size:.95rem;
+  }
+  .thu .txt{flex:1;min-width:0}
+  .thu .name{display:block;font-weight:800}
+  .thu .sub{display:block;color:var(--muted);font-size:.9rem;margin-top:1px;line-height:1.35}
+
+  /* ---------- Shows ---------- */
+  .shows{display:grid;gap:12px}
+  .show{
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    padding:17px 18px;box-shadow:var(--shadow);
+  }
+  .show .top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .show h3{margin:0;font-size:1.12rem;font-weight:800;line-height:1.25}
+  .show .when{
+    flex:none;font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--navy);background:var(--gold);border-radius:999px;padding:4px 10px;
+  }
+  .show p{margin:7px 0 0;color:var(--muted);line-height:1.5;font-size:.96rem}
+
+  footer{text-align:center;margin-top:40px;color:var(--muted);font-size:.95rem;line-height:1.6}
+  footer .sign{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.05em;
+    font-size:1.15rem;color:var(--ink)}
+
+  /* ---------- Desktop ---------- */
+  @media (min-width:920px){
+    .wrap{max-width:1040px;padding:44px 32px 56px;
+      display:grid;grid-template-columns:420px 1fr;gap:8px 52px;align-items:start}
+    .identity{position:sticky;top:44px;text-align:left;padding-top:26px}
+    h1{font-size:4.35rem}
+    .tagline{margin-left:0}
+    .next{margin-left:0}
+    .col{min-width:0}
+    .col h2:first-child{margin-top:8px}
+    .shows{grid-template-columns:1fr 1fr}
+    footer{grid-column:1/-1}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="identity">
+    <span class="handle">@Nonsense_Steve</span>
+    <h1>Nonsense<br /><span class="outline">Steve</span><br />Links</h1>
+    <p class="tagline">Everything in one place — Punching Air, The Who Farted Crew, community games, confident wrong answers, and full-blown wrestling chaos. <strong>Come hang out — chat is half the show.</strong></p>
+    <div class="next" role="status">
+      <span class="pulse" aria-hidden="true"></span>
+      <div>
+        <b id="nextTitle">Live Mon, Fri &amp; Sat · 7:00 PM CT</b>
+        <span id="nextSub">On Twitch — bring your best takes.</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="col">
+    <h2>Watch live</h2>
+    <div class="links">
+      <a class="card hero" href="https://twitch.tv/nonsense_steve" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4.3 2 2.5 6.4v13.1h4.9V22h2.7l2.4-2.5h3.9L21.5 14V2H4.3zm15.2 10.9-2.8 2.9h-5l-2.4 2.5v-2.5H5.1V4h14.4v8.9zM16.6 7.2v5.1h-2V7.2h2zm-5.2 0v5.1h-2V7.2h2z"/></svg>
+        </span>
+        <span class="txt">
+          <span class="name">Twitch</span>
+          <span class="sub">twitch.tv/nonsense_steve<br /><b>Mon · Fri · Sat — 7:00 PM CT</b></span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <div class="week" id="week" aria-label="Weekly stream schedule, 7 PM Central">
+      <div class="day" data-day="1"><div class="d">Mon</div><div class="t">7:00 PM CT</div></div>
+      <div class="day" data-day="5"><div class="d">Fri</div><div class="t">7:00 PM CT</div></div>
+      <div class="day" data-day="6"><div class="d">Sat</div><div class="t">7:00 PM CT</div></div>
+    </div>
+
+    <a class="thu" href="https://www.twitch.tv/darkwingmcduck" target="_blank" rel="noopener">
+      <span class="badge">Thu</span>
+      <span class="txt">
+        <span class="name">PWA Thursdays on Jeremy&rsquo;s channel</span>
+        <span class="sub">The Punching Air Wrestling Alliance throws down at twitch.tv/darkwingmcduck</span>
+      </span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <h2>Clips &amp; chaos</h2>
+    <div class="links">
+      <a class="card" href="https://www.youtube.com/@PunchingAir" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1C1.2 5.6 1 7.2 1 7.2S.8 9.1.8 11v1.8C.8 14.7 1 16.6 1 16.6s.2 1.6.9 2.3c.9.9 2 .9 2.6 1 1.9.2 7.5.3 7.5.3s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8V11c0-1.9-.2-3.8-.2-3.8zM9.8 15.1V8.4l6.2 3.4-6.2 3.3z"/></svg>
+        </span>
+        <span class="txt">
+          <span class="name">YouTube</span>
+          <span class="sub">@PunchingAir — Shorts &amp; highlights</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="card" href="https://www.tiktok.com/@punchingairgaming" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M19.6 6.7a5.8 5.8 0 0 1-3.5-4.2V2h-3.4v13.7a2.9 2.9 0 1 1-2-2.7V9.4a6.3 6.3 0 1 0 5.4 6.2V8.6a9 9 0 0 0 5.2 1.6V6.8c-.6 0-1.2 0-1.7-.1z"/></svg>
+        </span>
+        <span class="txt">
+          <span class="name">TikTok</span>
+          <span class="sub">@punchingairgaming — the best moments, fast</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="card" href="https://www.instagram.com/punchingairgaming/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">
+          <svg class="stroke" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="txt">
+          <span class="name">Instagram</span>
+          <span class="sub">@punchingairgaming — Reels &amp; Stories</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="card" href="https://www.facebook.com/profile.php?id=61588518023109" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V22h3.4z"/></svg>
+        </span>
+        <span class="txt">
+          <span class="name">Facebook</span>
+          <span class="sub">Punching Air — clips for the feed scrollers</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <h2>Also with the Crew</h2>
+    <div class="links">
+      <a class="card crew" href="https://whofartedcrew.com" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">
+          <svg class="stroke" viewBox="0 0 24 24" stroke-linecap="round"><path d="M3 8h9.5a2.5 2.5 0 1 0-2.4-3.2M2 12.5h13.5a2.5 2.5 0 1 1-2.4 3.2M3 17h6"/></svg>
+        </span>
+        <span class="txt">
+          <span class="name">The Who Farted Crew</span>
+          <span class="sub"><b>WhoFartedCrew.com</b> — variety &amp; co-op comedy gaming with Steve and the crew, plus the <i>Smell That?</i> podcast. Nobody leaves without laughing. Or blaming someone else for the smell.</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <h2>The lineup</h2>
+    <div class="shows">
+      <section class="show">
+        <div class="top"><h3>Community Game Mondays</h3><span class="when">Mondays</span></div>
+        <p>We play together, we lose together, we blame the game together. Jump in — there&rsquo;s always room for one more.</p>
+      </section>
+      <section class="show">
+        <div class="top"><h3>PWA</h3><span class="when">Thursdays</span></div>
+        <p>The Punching Air Wrestling Alliance: our online efed in WWE 2K26, starring characters made to represent community members. Titles change. Grudges are forever.</p>
+      </section>
+      <section class="show">
+        <div class="top"><h3>Battle of the Beats</h3><span class="when">On Twitch</span></div>
+        <p>Songs go head-to-head and chat picks the winner. Expect strong opinions, surprise upsets, and at least one tie nobody can break.</p>
+      </section>
+      <section class="show">
+        <div class="top"><h3>Book Smart</h3><span class="when">Wed mornings</span></div>
+        <p>Our pre-recorded show on the YouTube channel, dropping Wednesday mornings. Brains on the line and pride right behind them — no pressure, only glory.</p>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <div class="sign">See you in chat</div>
+    Nonsense Steve · Mon, Fri &amp; Sat 7:00 PM CT on Twitch
+  </footer>
+</div>
+
+<script>
+(function(){
+  var STREAM_DAYS=[1,5,6]; // Mon Fri Sat
+  var DAY_NAMES=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  try{
+    var parts=new Intl.DateTimeFormat("en-US",{
+      timeZone:"America/Chicago",weekday:"short",
+      year:"numeric",month:"numeric",day:"numeric",
+      hour:"numeric",minute:"numeric",hour12:false
+    }).formatToParts(new Date());
+    var p={};
+    parts.forEach(function(x){p[x.type]=x.value;});
+    var wdMap={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    var today=wdMap[p.weekday];
+    var hour=parseInt(p.hour,10)%24, minute=parseInt(p.minute,10);
+    var nowMins=hour*60+minute, startMins=19*60;
+
+    // Highlight today's stream day in the week strip.
+    document.querySelectorAll(".day").forEach(function(el){
+      if(parseInt(el.getAttribute("data-day"),10)===today){
+        el.classList.add("today");
+        el.querySelector(".t").textContent =
+          nowMins<startMins ? "Tonight · 7 PM CT" : "7:00 PM CT";
+      }
+    });
+
+    var title=document.getElementById("nextTitle");
+    var sub=document.getElementById("nextSub");
+    if(STREAM_DAYS.indexOf(today)!==-1 && nowMins<startMins){
+      var diff=startMins-nowMins;
+      var h=Math.floor(diff/60), m=diff%60;
+      title.textContent="Stream night — tonight at 7:00 PM CT";
+      sub.textContent="Kicking off in "+(h>0?h+"h ":"")+m+"m on Twitch. See you there.";
+    }else if(STREAM_DAYS.indexOf(today)!==-1 && nowMins<startMins+240){
+      title.textContent="It\u2019s stream night — 7:00 PM CT on Twitch";
+      sub.textContent="Head over and say hi in chat.";
+    }else{
+      for(var i=1;i<=7;i++){
+        var d=(today+i)%7;
+        if(STREAM_DAYS.indexOf(d)!==-1){
+          title.textContent="Next stream: "+DAY_NAMES[d]+" · 7:00 PM CT";
+          sub.textContent=(i===1?"That\u2019s tomorrow. ":"In "+i+" days. ")+"Mon, Fri & Sat on Twitch.";
+          break;
+        }
+      }
+    }
+  }catch(e){/* static schedule text already in place */}
+})();
+</script>
+</body>
+</html>
